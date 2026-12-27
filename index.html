@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ek Baat Dil Se</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#f8edf0;font-family:Georgia,serif;background:radial-gradient(circle at 15% 15%,#5b2947,transparent 32%),radial-gradient(circle at 85% 80%,#462b56,transparent 35%),linear-gradient(135deg,#160f20,#261322 55%,#120e1b)}
+main{width:min(760px,92%);margin:7vh auto;padding:clamp(22px,5vw,52px);border:1px solid #e9c3d044;border-radius:26px;background:#160e1ddd;box-shadow:0 24px 90px #0008;text-align:center}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:12px Arial;color:#f3d6a0}h1{font-size:clamp(34px,7vw,58px);font-weight:400;margin:15px 0 10px;color:#ffe8ed}.subtitle{color:#d8bdc7;font-size:17px;line-height:1.7}.flourish{color:#f3a6b9;font-size:28px;margin:18px}
+button{border:1px solid #f3a6b9aa;background:linear-gradient(135deg,#9c4969,#693957);color:white;border-radius:999px;padding:14px 25px;font-size:16px;cursor:pointer}
+#letter{display:none;margin-top:32px;animation:appear .8s ease both}.poem{white-space:pre-line;font-size:clamp(17px,3.2vw,21px);line-height:2;color:#f9e8ed}
+.addition{font-size:18px;line-height:1.9;color:#e7cbd4;margin:28px auto 8px;max-width:580px}.question{font-size:clamp(22px,4vw,30px);line-height:1.5;color:#f3d6a0;margin:30px 0 12px}.small{font:12px Arial;color:#c9aeb8;margin-top:28px}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+</style></head><body><main>
+<div class="eyebrow">Ek baat dil se</div><h1>For Someone Special</h1>
+<p class="subtitle">Kuch baatein kehne mein waqt lagta hai…<br>shayad aaj unhe lafzon mein kehne ki himmat hui hai.</p>
+<div class="flourish">✦</div><button id="open">Dil ki baat padho ♡</button>
+<section id="letter"><div class="poem">Adhoori chahtein meri, adhoori dastaan meri,
+Mere jazbe adhoore hain,
+Meri khwahishon ke paimaane adhoore hain,
+Mohabbat ke mere honton pe afsaane adhoore hain.
+
+Adhoorepan ki duniya ek mere chaaron taraf hai,
+Phir bhi apne dil ki gehraiyon ke saath,
+Apni saari sachchaiyon ke saath,
+Main ikraar karta hoon…
+
+Main tumse pyaar karta hoon,
+Main tumse pyaar karta hoon.</div>
+<p class="addition">Tumhari muskurahat mein ek alag si roshni hai, aur tumhari saadgi mein woh khoobsurti jo lafzon mein poori tarah bayaan nahi hoti. Tumse baat karke aam sa din bhi thoda khaas lagne lagta hai.</p>
+<p class="addition">Main koi bade-bade waade nahi karna chahta. Bas itna kehna hai ki tum mere liye khaas ho. Agar tum bhi aisa mehsoos karti ho, toh main tumhe aur achhe se jaan-na chaahunga.</p>
+<div class="question">Kya tum mujhe ek mauka dogi,<br>taaki hum is kahaani ka agla panna saath likh sakein? ♡</div>
+<p class="small">Tumhara jawab jo bhi ho, uski izzat rahegi.</p></section></main>
+<script>document.getElementById('open').addEventListener('click',function(){document.getElementById('letter').style.display='block';this.textContent='Dil ki baat khul gayi ♡';this.disabled=true;document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'start'});});</script>
+</body></html>
